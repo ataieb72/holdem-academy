@@ -1,0 +1,15 @@
+node_modules
+dist
+data
+.env
+.env.*
+.git
+.grok
+docs
+scripts
+*.md
+!README.md
+__pycache__
+*.pyc
+.pytest_cache
+terminals
