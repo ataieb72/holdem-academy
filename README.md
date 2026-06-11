@@ -35,6 +35,20 @@ Open http://localhost:5173
 
 Copy `.env.example` to `.env` and set your Google OAuth Client ID from [Google Cloud Console](https://console.cloud.google.com/). Also set `GOOGLE_CLIENT_ID` when starting the backend.
 
+## Deploy to Render
+
+1. Push this repo to GitHub
+2. [Render](https://render.com) → **New Blueprint** → connect repo
+3. Render applies `render.yaml` (Docker, persistent SQLite disk, HTTPS)
+4. Set `GOOGLE_CLIENT_ID` in Render environment (optional)
+
+Full guide: [docs/deployment-guide.md](docs/deployment-guide.md)
+
+Local production test:
+```powershell
+.\scripts\deploy-prod.ps1
+```
+
 ## Agent Smith Workflow
 
 This project uses the Agent Smith dev methodology. Start sessions with:

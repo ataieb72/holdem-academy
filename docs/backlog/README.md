@@ -19,9 +19,11 @@
 | F11 — OAuth login | ✅ Done | Google sign-in |
 | F12 — PWA / mobile | ✅ Done | Offline lessons, installable |
 
+| F13 — Production deploy | ✅ Ready | Dockerfile + render.yaml |
+
 ## Recommended Next
 
-1. Deploy to Render/Vercel + managed DB
+1. Push to GitHub and deploy via Render Blueprint
 2. Leaderboard for quiz scores
 3. Multi-language lesson support
 
