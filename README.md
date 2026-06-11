@@ -35,12 +35,22 @@ Open http://localhost:5173
 
 Copy `.env.example` to `.env` and set your Google OAuth Client ID from [Google Cloud Console](https://console.cloud.google.com/). Also set `GOOGLE_CLIENT_ID` when starting the backend.
 
-## Deploy to Render
+## Deploy
 
-1. Push this repo to GitHub
-2. [Render](https://render.com) → **New Blueprint** → connect repo
-3. Render applies `render.yaml` (Docker, persistent SQLite disk, HTTPS)
-4. Set `GOOGLE_CLIENT_ID` in Render environment (optional)
+### GitHub Pages (frontend + offline PWA)
+
+```powershell
+git remote set-url origin https://github.com/ataieb72/holdem-academy.git
+git push -u origin main
+```
+
+Then enable **Pages → GitHub Actions** in repo settings.
+
+**Live at:** https://ataieb72.github.io/holdem-academy/
+
+### Render (full stack with accounts API)
+
+[Render](https://render.com) → **New Blueprint** → connect `ataieb72/holdem-academy`
 
 Full guide: [docs/deployment-guide.md](docs/deployment-guide.md)
 

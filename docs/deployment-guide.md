@@ -1,6 +1,26 @@
 # Deployment Guide — Hold'em Academy
 
-## Recommended: Render (Docker)
+## GitHub Pages (ataieb72)
+
+**Live URL:** https://ataieb72.github.io/holdem-academy/
+
+### One-time setup
+
+1. Create repo on GitHub: `ataieb72/holdem-academy` (public)
+2. Push this project:
+   ```powershell
+   cd "C:\Users\ahmed\Desktop\poker-tutorial"
+   git remote set-url origin https://github.com/ataieb72/holdem-academy.git
+   git push -u origin main
+   ```
+3. GitHub repo → **Settings** → **Pages** → Source: **GitHub Actions**
+4. The workflow `.github/workflows/deploy-pages.yml` runs automatically on push
+
+Guest mode, lessons, quiz, and PWA work on GitHub Pages. Account sync requires the Render backend below.
+
+---
+
+## Full stack: Render (Docker + API)
 
 Single container serves the React PWA and FastAPI API on one URL. SQLite database persists on a Render disk.
 
